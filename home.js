@@ -31,10 +31,6 @@ function displayProducts(list = products) {
   document.getElementById("tableBody1").innerHTML = table;
 }
 
-
-
-
-
 // 🔍 Search Product
 function searchProduct() {
   let searchValue = document.getElementById("search").value.toLowerCase();

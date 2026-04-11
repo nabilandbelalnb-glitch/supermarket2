@@ -95,7 +95,6 @@ input {
   outline: grey;
 }
 
-
 a {
   cursor: pointer;
 }
@@ -117,12 +116,4 @@ button {
   border-radius: 10px;
   cursor: pointer;
   width: 99px;
-}
-
-td input {
-  width: 61px;
-  margin-right: 54px;
-  border: none;
-  background-color: transparent;
-  font-size: 16px;
 }
