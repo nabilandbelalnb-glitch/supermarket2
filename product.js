@@ -46,12 +46,17 @@ function displayProducts(list = products) {
         <td>
           <button class="delete" onclick="deleteProduct(${index})">Delete</button>
         </td>
+        </td>
+
+        </td>
       </tr>
     `;
   });
 
   document.getElementById("tableBody").innerHTML = table;
 }
+
+// const btn = document.getElementById("openModal");
 
 // ❌ Delete Product
 function deleteProduct(index) {
