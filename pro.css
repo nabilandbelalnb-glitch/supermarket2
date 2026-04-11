@@ -88,28 +88,13 @@ button.delete {
   border-radius: 5px;
   cursor: pointer;
   position: relative;
-  left: 30px;
+  left: 90px;
 }
 
 input {
   outline: grey;
 }
 
-.plus,
-.minus {
-  border: none;
-  background-color: #6366f1;
-  padding: 10px;
-  border-radius: 4px;
-  color: white;
-  position: relative;
-  left: 42px;
-}
-
-.minus {
-  position: relative;
-  left: 136px;
-}
 
 a {
   cursor: pointer;
@@ -132,4 +117,12 @@ button {
   border-radius: 10px;
   cursor: pointer;
   width: 99px;
+}
+
+td input {
+  width: 61px;
+  margin-right: 54px;
+  border: none;
+  background-color: transparent;
+  font-size: 16px;
 }

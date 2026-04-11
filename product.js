@@ -10,13 +10,14 @@ function addProduct() {
   let name = document.getElementById("name").value;
   let price = document.getElementById("price").value;
   let count = document.getElementById("count").value;
+  let old_price = document.getElementById("old_price").value;
 
-  if (name === "" || price === "" || count === "") {
+  if (name === "" || price === "" || count === "" || old_price === "") {
     alert("Please fill all fields");
     return;
   }
 
-  let product = { name, price, count };
+  let product = { name, price, count, old_price };
   products.push(product);
 
   saveToLocalStorage();
@@ -38,15 +39,12 @@ function displayProducts(list = products) {
       <tr>
         <td>${product.name}</td>
         <td>${product.price}</td>
+        <td>${product.old_price}</td>
         <td class ='count'>${product.count}</td>
+        <td>${(product.old_price - product.price) * product.count}</td>
+        <td></td>
         <td>
           <button class="delete" onclick="deleteProduct(${index})">Delete</button>
-        </td>
-              <td>
-          <button class="plus" onclick="plus()">+</button>
-        </td>
-              <td>
-          <button class="minus" onclick="minus()">-</button>
         </td>
       </tr>
     `;
@@ -61,22 +59,6 @@ function deleteProduct(index) {
   saveToLocalStorage();
   displayProducts();
 }
-
-// plus count
-
-let count1 = document.querySelector(".count");
-let plus = document.querySelector(".plus");
-let minus = document.querySelector(".minus");
-
-plus.onclick = function () {
-  count1.textContent = +count1.textContent + 1;
-};
-
-// minus count
-
-minus.onclick = function () {
-  count1.textContent = +count1.textContent - 1;
-};
 
 // 🔍 Search Product
 function searchProduct() {
@@ -93,5 +75,6 @@ function searchProduct() {
 function clearInputs() {
   document.getElementById("name").value = "";
   document.getElementById("price").value = "";
+  document.getElementById("old_price").value = "";
   document.getElementById("count").value = "";
 }
